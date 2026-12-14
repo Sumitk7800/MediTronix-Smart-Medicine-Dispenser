@@ -1,0 +1,1 @@
+digraph G {rankdir=LR; node [shape=box,style="rounded,filled",fillcolor="#e8f1f8",fontname="Arial"]; Keypad -> Controller -> "Servo gates" -> Outlets; Controller -> LCD; "5 V supply" -> Controller; "Servo supply" -> "Servo gates";}

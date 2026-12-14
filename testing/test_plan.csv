@@ -1,0 +1,10 @@
+ID,Test,Expected,Observed,Status
+T01,Startup,All gates commanded closed,,Not tested
+T02,Select 1 then confirm,Only gate 1 opens and closes,,Not tested
+T03,Select 2 then confirm,Only gate 2 opens and closes,,Not tested
+T04,Select 3 then confirm,Only gate 3 opens and closes,,Not tested
+T05,Cancel,No actuation,,Not tested
+T06,Invalid key,No actuation,,Not tested
+T07,Key during cycle,Ignored,,Not tested
+T08,Power interruption,Inspect restart behavior,,Not tested
+T09,Jam or empty bin,Document lack of detection,,Not tested
